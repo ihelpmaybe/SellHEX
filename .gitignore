@@ -1,0 +1,5 @@
+# Local only — never ship research dumps or boot helpers
+LOCAL.md
+START.cmd
+interviews/
+sources/
