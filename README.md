@@ -1,7 +1,7 @@
 # Sell School
 
 **Teach belief → proof → product.**  
-Mobile-first coach for selling HEX, PulseChain, PulseX, and ProveX — official sites only.
+Mobile-first coach for selling HEX, PulseChain, PulseX, and ProveX — official sites only. Not financial advice.
 
 [![Live](https://img.shields.io/badge/live-Pages-c9a227?style=flat-square&labelColor=0c0b09)](https://ihelpmaybe.github.io/SellHEX/)
 
