@@ -1,5 +1,6 @@
-/* Sell School — cache shell + Field pocket assets for offline phone use. */
-const CACHE = "sellschool-pocket-v1";
+/* Sell School — cache shell + Field pocket assets for offline phone use.
+   No skipWaiting / forced claim on install — user gets the new shell on next visit. */
+const CACHE = "sellschool-pocket-v2";
 
 const PRECACHE = [
   "./",
@@ -11,16 +12,14 @@ const PRECACHE = [
 ];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()),
-  );
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)));
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))),
-    ).then(() => self.clients.claim()),
+    ),
   );
 });
 
@@ -49,7 +48,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   // Official sites — network first, cache fallback (best-effort; may be opaque)
-  const official = ["hex.com", "pulsechain.com", "pulsex.com"];
+  const official = ["hex.com", "pulsechain.com", "pulsex.com", "provex.com"];
   if (official.some((h) => url.hostname === h || url.hostname.endsWith(`.${h}`))) {
     event.respondWith(
       fetch(req)

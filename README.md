@@ -22,8 +22,10 @@ Static **GitHub Pages** build of Sell School (PWA).
 
 Source / local Vite app lives next to this tree as `SellHEX-app` (not in this Pages repo).
 
+**License:** MIT (see `LICENSE`).
+
 ---
 
 ## Status
 
-**Done.** Live face · tip · surveys · coach doors shipped.
+Live face · tip · surveys · coach doors. Hell pass 2026-12-04: no silent SW update, dark `#000` flash guard, orphan asset hashes removed.
