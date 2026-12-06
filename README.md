@@ -16,11 +16,10 @@ Static **GitHub Pages** build of Sell School (PWA).
 | | |
 |---|---|
 | **School / Field / Gym** | Belief → proof → drills |
-| **Tip jar** | Signed hub `donate.json` → bunker `0x64fB…F64d` |
+| **Tip jar** | Hub footer → signed [`donate.json`](https://ihelpmaybe.github.io/donate.json) |
 | **Surveys** | https://ihelpmaybe.github.io/surveys/ |
 | **Official only** | [hex.com](https://hex.com) · [pulsechain.com](https://pulsechain.com) · [pulsex.com](https://pulsex.com) · [provex.com](https://provex.com) |
-
-Source / local Vite app lives next to this tree as `SellHEX-app` (not in this Pages repo).
+| **Teach kit** | [`teach/COURSE.md`](./teach/COURSE.md) |
 
 **License:** MIT (see `LICENSE`).
 
@@ -28,4 +27,4 @@ Source / local Vite app lives next to this tree as `SellHEX-app` (not in this Pa
 
 ## Status
 
-Live face · tip · surveys · coach doors. Hell pass 2026-12-04: no silent SW update, dark `#000` flash guard, orphan asset hashes removed.
+Live face · tip · surveys · coach doors · SEO (`robots.txt` · `sitemap.xml` · `og.png`) · remote-aware contract.
